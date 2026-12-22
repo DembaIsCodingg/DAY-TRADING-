@@ -1,0 +1,1136 @@
+window.GOLD_CLOTH_DATA = {
+    "meta":  {
+                 "title":  "GOLD CLOTH",
+                 "subtitle":  "AMT × Volume Profile Backtest \u0026 Live Archive",
+                 "owner":  "Demba Soumare",
+                 "strategyVersion":  "Gold Cloth v2 (4H Framing × AMT/VP)",
+                 "lastUpdated":  "2026-12-22",
+                 "defaultRiskUsd":  350,
+                 "dailyLockoutUsd":  700
+             },
+    "trades":  [
+                   {
+                       "id":  "2026-10-01-mes-1",
+                       "date":  "2026-10-01",
+                       "dayOfWeek":  "Thu",
+                       "month":  "2026-10",
+                       "mode":  "Backtest",
+                       "symbol":  "MES1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Gold (A+)",
+                       "size":  "4 MES",
+                       "entry":  "7,698.25",
+                       "stop":  "7,718.75",
+                       "exit":  "7,681.00",
+                       "open10":  "7,711.50",
+                       "riskUsd":  355,
+                       "pnlUsd":  345,
+                       "rMultiple":  1.0,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "Shorted top of lower D-shape beneath 2x CSVAH + 10:00 Open (7,711.50) with zero heat.",
+                       "lesson":  "Exact $350 Micro sizing (4 MES on a buffered 20-pt stop) kept drawdown calm and delivered an effortless 1:1 opener.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-10-01-01-4h.png",
+                                          "caption":  "4H Bearish Helmet Framing below Weekly Open"
+                                      },
+                                      {
+                                          "src":  "images/2026-10-01-02-exec.png",
+                                          "caption":  "1m Execution \u0026 Clean Target Hit (+$345)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-10-02-mes-1",
+                       "date":  "2026-10-02",
+                       "dayOfWeek":  "Fri",
+                       "month":  "2026-10",
+                       "mode":  "Backtest",
+                       "symbol":  "MES1!",
+                       "bias":  "Bullish",
+                       "direction":  "Long",
+                       "condition":  "ON Expansion",
+                       "rank":  "Gold (A+)",
+                       "size":  "7 MES",
+                       "entry":  "7,792.25",
+                       "stop":  "7,782.00",
+                       "exit":  "7,802.25",
+                       "open10":  "7,791.00",
+                       "riskUsd":  358,
+                       "pnlUsd":  350,
+                       "rMultiple":  1.0,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "Sniper buy limit at OPOC (7,792.25) after HUD flipped LONGS ONLY (\u003e10:00); 1:1 TP into OVAH.",
+                       "lesson":  "Overnight already rallied +80 pts — respecting Condition #3 by taking a clean 1:1 internal scalp at OVAH locked profit cleanly.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-10-02-01-4h.png",
+                                          "caption":  "4H Bullish Framing after V-Shaped Recovery"
+                                      },
+                                      {
+                                          "src":  "images/2026-10-02-02-pre.png",
+                                          "caption":  "Pre-Open +80pt Overnight Expansion Context"
+                                      },
+                                      {
+                                          "src":  "images/2026-10-02-03-exec.png",
+                                          "caption":  "Sniper Limit at OPOC -\u003e 1:1 TP at OVAH (+$350)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-10-06-mes-1",
+                       "date":  "2026-10-06",
+                       "dayOfWeek":  "Tue",
+                       "month":  "2026-10",
+                       "mode":  "Backtest",
+                       "symbol":  "MES1!",
+                       "bias":  "Bullish",
+                       "direction":  "Long",
+                       "condition":  "No Wick Yet",
+                       "rank":  "Bronze (B)",
+                       "size":  "14 MES",
+                       "entry":  "7,883.50",
+                       "stop":  "7,878.50",
+                       "exit":  "7,878.50",
+                       "open10":  "7,876.00",
+                       "riskUsd":  350,
+                       "pnlUsd":  -350,
+                       "rMultiple":  -1.0,
+                       "result":  "Loss",
+                       "compliant":  false,
+                       "violation":  "Chased thin yellow air (No Wick Yet) + tight 5-pt SL on 14 MES",
+                       "setupSummary":  "Bought thin yellow air +12 pts above CSVAH after a straight +105-pt run with zero lower wick.",
+                       "lesson":  "Birth of Condition #2 (No Wick Yet): when 9:30 runs straight with bias, NEVER chase at 10:00 — wait for the lower wick first! Hard $350 stop saved the account.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-10-06-01-stop.png",
+                                          "caption":  "Stopped Out in Thin Yellow Air Above Value"
+                                      },
+                                      {
+                                          "src":  "images/2026-10-06-02-rewind.png",
+                                          "caption":  "10:08 Rewind Showing Zero Lower Wick"
+                                      },
+                                      {
+                                          "src":  "images/2026-10-06-03-after.png",
+                                          "caption":  "Post-Wick Continuation Proving Condition #2"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-10-08-mes-1",
+                       "date":  "2026-10-08",
+                       "dayOfWeek":  "Thu",
+                       "month":  "2026-10",
+                       "mode":  "Backtest",
+                       "symbol":  "MES1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "No Wick Yet",
+                       "rank":  "Gold (A+)",
+                       "size":  "7 MES",
+                       "entry":  "7,831.50",
+                       "stop":  "7,840.00",
+                       "exit":  "7,820.50",
+                       "open10":  "7,831.50",
+                       "riskUsd":  297.5,
+                       "pnlUsd":  385,
+                       "rMultiple":  1.3,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "Waited patiently for 10:00 upper wick (7,844) to fail back below 10:00 Open; four A+ markers at 3x CSPOC+VWAP+10:00 O.",
+                       "lesson":  "Waiting for price to cross back below 10:00 Open cannot cost you money — if it never returns, you lose $0; when it does, you get zero heat.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-10-08-01-4h.png",
+                                          "caption":  "4H Bearish Helmet Framing"
+                                      },
+                                      {
+                                          "src":  "images/2026-10-08-02-exec.png",
+                                          "caption":  "10:45 Reclaim Below 10:00 Open -\u003e Zero-Heat TP (+$385)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-10-09-mes-1",
+                       "date":  "2026-10-09",
+                       "dayOfWeek":  "Fri",
+                       "month":  "2026-10",
+                       "mode":  "Backtest",
+                       "symbol":  "MES1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Bronze (B)",
+                       "size":  "7 MES",
+                       "entry":  "7,837.50",
+                       "stop":  "7,845.75",
+                       "exit":  "7,845.75",
+                       "open10":  "7,836.00",
+                       "riskUsd":  350,
+                       "pnlUsd":  -350,
+                       "rMultiple":  -1.0,
+                       "result":  "Loss",
+                       "compliant":  false,
+                       "violation":  "HUD hidden — shorted above green 10:00 Open (CLASH)",
+                       "setupSummary":  "Shorted above 10:00 Open (7,836.00) after price swept 7,828 thin tail and flipped the 4H candle green.",
+                       "lesson":  "NEVER turn off the Gold Cloth HUD! Re-enabling it showed CLASH — HANDS OFF! flashing red right before the entry.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-10-09-01-4h.png",
+                                          "caption":  "4H Bearish Lower Highs"
+                                      },
+                                      {
+                                          "src":  "images/2026-10-09-02-open.png",
+                                          "caption":  "10:00 AM Setup Before Reclaim"
+                                      },
+                                      {
+                                          "src":  "images/2026-10-09-03-stop.png",
+                                          "caption":  "Stopped Above Green 10:00 Open"
+                                      },
+                                      {
+                                          "src":  "images/2026-10-09-04-hud.png",
+                                          "caption":  "HUD Turned Back On — Flashed CLASH"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-10-13-mgc-1",
+                       "date":  "2026-10-13",
+                       "dayOfWeek":  "Tue",
+                       "month":  "2026-10",
+                       "mode":  "Backtest",
+                       "symbol":  "MGC1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "No Wick Yet",
+                       "rank":  "Gold (A+)",
+                       "size":  "6 MGC",
+                       "entry":  "4,192.2",
+                       "stop":  "4,197.8",
+                       "exit":  "4,186.3",
+                       "open10":  "4,192.3",
+                       "riskUsd":  336,
+                       "pnlUsd":  354,
+                       "rMultiple":  1.1,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "Condition #2 mirror on Micro Gold: waited for 4,196.7 top wick, shorted 2x OVAL + 10:00 Open retest.",
+                       "lesson":  "Buffering the stop past the real swing wick (4,197.8) survived a classic 4,196.7 double purge by 1.1 full points and paid cleanly.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-10-13-01-4h.png",
+                                          "caption":  "MGC 4H Bearish Below Weekly Open (4,221)"
+                                      },
+                                      {
+                                          "src":  "images/2026-10-13-02-clash.png",
+                                          "caption":  "10:00 AM No Wick Yet — Obeying CLASH"
+                                      },
+                                      {
+                                          "src":  "images/2026-10-13-03-flip.png",
+                                          "caption":  "Top Wick Printed \u0026 Flip to SHORTS ONLY"
+                                      },
+                                      {
+                                          "src":  "images/2026-10-13-04-exec.png",
+                                          "caption":  "Buffered SL Survived Double Purge -\u003e TP (+$354)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-11-03-es-1",
+                       "date":  "2026-11-03",
+                       "dayOfWeek":  "Tue",
+                       "month":  "2026-11",
+                       "mode":  "Backtest",
+                       "symbol":  "ES1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Bronze (B)",
+                       "size":  "1 ES",
+                       "entry":  "7,589.00",
+                       "stop":  "7,594.00",
+                       "exit":  "7,594.00",
+                       "open10":  "7,591.25",
+                       "riskUsd":  250,
+                       "pnlUsd":  -250,
+                       "rMultiple":  -1.0,
+                       "result":  "Loss",
+                       "compliant":  false,
+                       "violation":  "Entered before clean close below 7,583 OVAH",
+                       "setupSummary":  "First short attempt at 7,589 before price accepted below OVAH (7,583).",
+                       "lesson":  "Wait for confirmed acceptance below stacked VP before clicking sell.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-11-03-01-4h.png",
+                                          "caption":  "4H Bearish Framing"
+                                      },
+                                      {
+                                          "src":  "images/2026-11-03-02-open.png",
+                                          "caption":  "10:00 AM Setup Context"
+                                      },
+                                      {
+                                          "src":  "images/2026-11-03-03-result.png",
+                                          "caption":  "Reclaim Above 10:00 Open (7,591.25)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-11-03-es-2",
+                       "date":  "2026-11-03",
+                       "dayOfWeek":  "Tue",
+                       "month":  "2026-11",
+                       "mode":  "Backtest",
+                       "symbol":  "ES1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Bronze (B)",
+                       "size":  "1 ES",
+                       "entry":  "7,586.50",
+                       "stop":  "No Bracket SL",
+                       "exit":  "7,591.50+",
+                       "open10":  "7,591.25",
+                       "riskUsd":  250,
+                       "pnlUsd":  -250,
+                       "rMultiple":  -1.0,
+                       "result":  "Loss",
+                       "compliant":  false,
+                       "violation":  "No hard bracket SL — held through green 10:00 Open reclaim",
+                       "setupSummary":  "Second short at 7,586.50 ran against us without a hard bracket SL as 4H flipped green.",
+                       "lesson":  "ALWAYS attach a hard bracket SL on entry. Once 10:00 Open reclaims green, bears are dead.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-11-03-03-result.png",
+                                          "caption":  "Reclaim Above 10:00 Open Without Bracket SL"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-11-04-es-1",
+                       "date":  "2026-11-04",
+                       "dayOfWeek":  "Wed",
+                       "month":  "2026-11",
+                       "mode":  "Backtest",
+                       "symbol":  "ES1!",
+                       "bias":  "Bullish",
+                       "direction":  "Long",
+                       "condition":  "ON Expansion",
+                       "rank":  "Silver (A)",
+                       "size":  "1 ES",
+                       "entry":  "7,715.25",
+                       "stop":  "7,705.25",
+                       "exit":  "7,725.25",
+                       "open10":  "7,715.00",
+                       "riskUsd":  250,
+                       "pnlUsd":  250,
+                       "rMultiple":  1.0,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "Classic +240pt overnight expansion — grabbed a clean +10pt (+40t) internal scalp off 10:00 Open.",
+                       "lesson":  "Recognized pre-open fuel was burned; took +1.0R and exited right before NY reversed to 7,699.50.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-11-04-01-4h.png",
+                                          "caption":  "4H Bullish V-Shaped Displacement"
+                                      },
+                                      {
+                                          "src":  "images/2026-11-04-02-open.png",
+                                          "caption":  "10:00 Open Stack After Overnight Expansion"
+                                      },
+                                      {
+                                          "src":  "images/2026-11-04-03-exec.png",
+                                          "caption":  "Clean +10pt Scalp Locked Before Reversal (+1.0R)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-11-05-es-0",
+                       "date":  "2026-11-05",
+                       "dayOfWeek":  "Thu",
+                       "month":  "2026-11",
+                       "mode":  "Backtest",
+                       "symbol":  "ES1!",
+                       "bias":  "Bullish",
+                       "direction":  "None",
+                       "condition":  "Invalidated",
+                       "rank":  "No Trade",
+                       "size":  "0",
+                       "entry":  "—",
+                       "stop":  "—",
+                       "exit":  "—",
+                       "open10":  "7,580.00",
+                       "riskUsd":  0,
+                       "pnlUsd":  0,
+                       "rMultiple":  0.0,
+                       "result":  "No Trade",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "Came in Bullish, but 9:30 crashed -127 pts vertically through 7,626 Weekly Open before 10:00 AM.",
+                       "lesson":  "Waiting to 10:00 AM saved us from a -350pt crash down to 7,350! Doing nothing is an elite position.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-11-05-01-4h.png",
+                                          "caption":  "Pre-Open Bull Flag Above Weekly Open"
+                                      },
+                                      {
+                                          "src":  "images/2026-11-05-02-crash.png",
+                                          "caption":  "9:30 Vertical Liquidation Invalidating Bullish Bias"
+                                      },
+                                      {
+                                          "src":  "images/2026-11-05-03-saved.png",
+                                          "caption":  "Aftermath: -230pt Further Dump Dodged ($0 Lost)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-11-06-es-1",
+                       "date":  "2026-11-06",
+                       "dayOfWeek":  "Fri",
+                       "month":  "2026-11",
+                       "mode":  "Backtest",
+                       "symbol":  "ES1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Silver (A)",
+                       "size":  "1 ES",
+                       "entry":  "7,451.00",
+                       "stop":  "7,461.00",
+                       "exit":  "7,461.00",
+                       "open10":  "7,461.50",
+                       "riskUsd":  250,
+                       "pnlUsd":  -250,
+                       "rMultiple":  -1.0,
+                       "result":  "Loss",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "First short entry at 7,451 clipped on a clean double purge up to 7,461.50.",
+                       "lesson":  "Normal -1R cost of doing business — respected the hard stop and stayed calm for the re-entry.",
+                       "images":  [
+
+                                  ]
+                   },
+                   {
+                       "id":  "2026-11-06-es-2",
+                       "date":  "2026-11-06",
+                       "dayOfWeek":  "Fri",
+                       "month":  "2026-11",
+                       "mode":  "Backtest",
+                       "symbol":  "ES1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Gold (A+)",
+                       "size":  "1 ES",
+                       "entry":  "7,461.50",
+                       "stop":  "7,472.50",
+                       "exit":  "7,422.75",
+                       "open10":  "7,461.50",
+                       "riskUsd":  250,
+                       "pnlUsd":  875,
+                       "rMultiple":  3.5,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "Re-entered cleanly at 7,461.50 after double purge and caught full LVN flush to 7,422.75 (CSVAL).",
+                       "lesson":  "Max 2 trades rule exists for this exact moment: recovering -1R with a +3.5R home run (+2.5R net day).",
+                       "images":  [
+
+                                  ]
+                   },
+                   {
+                       "id":  "2026-11-11-es-1",
+                       "date":  "2026-11-11",
+                       "dayOfWeek":  "Wed",
+                       "month":  "2026-11",
+                       "mode":  "Backtest",
+                       "symbol":  "ES1!",
+                       "bias":  "Bullish",
+                       "direction":  "Long",
+                       "condition":  "Trap Set",
+                       "rank":  "Gold (A+)",
+                       "size":  "1 ES",
+                       "entry":  "7,601.50",
+                       "stop":  "7,596.50",
+                       "exit":  "7,632.25",
+                       "open10":  "7,601.50",
+                       "riskUsd":  250,
+                       "pnlUsd":  1537.5,
+                       "rMultiple":  6.1,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "Monster trade: Bullish bias, sniper fill at CSVAL sweep with hard $250 SL, rode green 4H body +30.75 pts (+123t).",
+                       "lesson":  "Letting a clean Condition #1 winner run through the 4H expansion pays for six full stop-outs in a single morning.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-11-11-01-4h.png",
+                                          "caption":  "4H Bullish Structure"
+                                      },
+                                      {
+                                          "src":  "images/2026-11-11-02-exec.png",
+                                          "caption":  "Sniper CSVAL Entry -\u003e +30.75pt (+6.1R) Monster Win"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-11-12-es-1",
+                       "date":  "2026-11-12",
+                       "dayOfWeek":  "Thu",
+                       "month":  "2026-11",
+                       "mode":  "Backtest",
+                       "symbol":  "ES1!",
+                       "bias":  "Bullish",
+                       "direction":  "Long",
+                       "condition":  "Trap Set",
+                       "rank":  "Gold (A+)",
+                       "size":  "1 ES",
+                       "entry":  "7,607.25",
+                       "stop":  "7,597.25",
+                       "exit":  "7,666.50",
+                       "open10":  "7,607.25",
+                       "riskUsd":  250,
+                       "pnlUsd":  1475,
+                       "rMultiple":  5.9,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "Caught 3x OPOC + CSVAL at 7,607.25 and rode the entire 4H body +59.25 pts to 7,666.50 high.",
+                       "lesson":  "Logged conservatively at +5.9R (10-pt MES stop model; +$2,962.50 actual on 1 ES). Back-to-back 5R+ wins!",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-11-12-01-4h.png",
+                                          "caption":  "4H Bullish Trend Way Above Weekly Open"
+                                      },
+                                      {
+                                          "src":  "images/2026-11-12-02-mid.png",
+                                          "caption":  "3x OPOC + CSVAL Sniper Fill"
+                                      },
+                                      {
+                                          "src":  "images/2026-11-12-03-exit.png",
+                                          "caption":  "Full +59.25pt Ride to 7,666.50 (+5.9R)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-11-13-es-1",
+                       "date":  "2026-11-13",
+                       "dayOfWeek":  "Fri",
+                       "month":  "2026-11",
+                       "mode":  "Backtest",
+                       "symbol":  "ES1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Silver (A)",
+                       "size":  "1 ES",
+                       "entry":  "7,551.75",
+                       "stop":  "7,557.25",
+                       "exit":  "7,535.00",
+                       "open10":  "7,565.00",
+                       "riskUsd":  250,
+                       "pnlUsd":  750,
+                       "rMultiple":  3.0,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "Skipped 9:30 breakdown, didn\u0027t chase 7,581; shorted top of lower D-shape at 7,551.75 for +16.75 pts (+67t).",
+                       "lesson":  "Refusing to chase and limiting the top edge of the lower D-shape gave a clean +3.0R right before the 7,555 bounce.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-11-13-01-open.png",
+                                          "caption":  "9:30 -60pt Breakdown Avoided"
+                                      },
+                                      {
+                                          "src":  "images/2026-11-13-02-4h.png",
+                                          "caption":  "4H Triple Rejection Breakdown"
+                                      },
+                                      {
+                                          "src":  "images/2026-11-13-03-exec.png",
+                                          "caption":  "Lower D-Shape Top Edge Short (+3.0R)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-11-17-es-1",
+                       "date":  "2026-11-17",
+                       "dayOfWeek":  "Tue",
+                       "month":  "2026-11",
+                       "mode":  "Backtest",
+                       "symbol":  "ES1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Gold (A+)",
+                       "size":  "1 ES",
+                       "entry":  "7,419.50",
+                       "stop":  "7,429.50",
+                       "exit":  "7,359.25",
+                       "open10":  "7,432.75",
+                       "riskUsd":  250,
+                       "pnlUsd":  1500,
+                       "rMultiple":  6.0,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "10:00 Open (7,432.75) A+ trap, sniper entry at 4x OVAL+PDVAL+CSPOC, zero drawdown for +60.25 pts.",
+                       "lesson":  "4-level VP stack + Bearish 4H below Weekly Open = institutional freight train (+6.0R conservative; +$3,012.50 on 1 ES).",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-11-17-01-4h.png",
+                                          "caption":  "4H Clean Breakdown Below Weekly Open"
+                                      },
+                                      {
+                                          "src":  "images/2026-11-17-02-exec.png",
+                                          "caption":  "4x Stack Sniper Entry — Zero Drawdown"
+                                      },
+                                      {
+                                          "src":  "images/2026-11-17-03-exit.png",
+                                          "caption":  "Actual Exit at 7,359.25 (+60.25 pts / +6.0R)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-11-18-es-1",
+                       "date":  "2026-11-18",
+                       "dayOfWeek":  "Wed",
+                       "month":  "2026-11",
+                       "mode":  "Backtest",
+                       "symbol":  "ES1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Gold (A+)",
+                       "size":  "1 ES",
+                       "entry":  "7,358.50",
+                       "stop":  "7,368.75",
+                       "exit":  "7,319.75",
+                       "open10":  "7,374.50",
+                       "riskUsd":  250,
+                       "pnlUsd":  1025,
+                       "rMultiple":  4.1,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "Double A+ trap under 10:00 Open (7,374.50), buffered 10.25-pt SL, zero heat straight to 7,320 equal lows (+155t).",
+                       "lesson":  "Six wins in a row! Targeting clear 4H equal lows (7,320) turned a routine short into +4.1R.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-11-18-01-exec.png",
+                                          "caption":  "Double A+ Trap -\u003e Exact 7,320 Equal Lows (+4.1R)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-11-19-es-1",
+                       "date":  "2026-11-19",
+                       "dayOfWeek":  "Thu",
+                       "month":  "2026-11",
+                       "mode":  "Backtest",
+                       "symbol":  "ES1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Gold (A+)",
+                       "size":  "1 ES",
+                       "entry":  "7,406.25",
+                       "stop":  "7,415.50",
+                       "exit":  "7,332.00",
+                       "open10":  "7,402.00",
+                       "riskUsd":  250,
+                       "pnlUsd":  2000,
+                       "rMultiple":  8.0,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "Selling masterclass: clean bracket SL (7,415.50), zero panic, rode -250pt crash for +74.25 pts (+297 ticks).",
+                       "lesson":  "Seven straight wins! Best trade of the archive (+8.0R / +$3,712.50 actual on 1 ES) from simply trusting the hard bracket.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-11-19-01-4h.png",
+                                          "caption":  "4H Helmet Read Below Weekly Open"
+                                      },
+                                      {
+                                          "src":  "images/2026-11-19-02-open.png",
+                                          "caption":  "10:00 AM Setup After 9:30 Upper Spike"
+                                      },
+                                      {
+                                          "src":  "images/2026-11-19-03-mid.png",
+                                          "caption":  "Clean Bracket Execution — Zero Panic"
+                                      },
+                                      {
+                                          "src":  "images/2026-11-19-04-exit.png",
+                                          "caption":  "Selling Masterclass Exit at 7,332.00 (+8.0R)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-11-20-es-1",
+                       "date":  "2026-11-20",
+                       "dayOfWeek":  "Fri",
+                       "month":  "2026-11",
+                       "mode":  "Backtest",
+                       "symbol":  "ES1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Gold (A+)",
+                       "size":  "1 ES",
+                       "entry":  "7,157.25",
+                       "stop":  "7,172.75",
+                       "exit":  "7,097.50",
+                       "open10":  "7,204.25",
+                       "riskUsd":  250,
+                       "pnlUsd":  950,
+                       "rMultiple":  3.8,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "10:00 Open rejected 7,210 thin tail; patient entry below CSPOC, zero heat, rode red 4H body +59.75 pts (+239t).",
+                       "lesson":  "Eight straight wins \u0026 a perfect 4-for-4 Week 3 (+21.9R in a single week!).",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-11-20-01-exec.png",
+                                          "caption":  "Patient Entry Below CSPOC -\u003e +239 Ticks (+3.8R)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-11-24-es-1",
+                       "date":  "2026-11-24",
+                       "dayOfWeek":  "Tue",
+                       "month":  "2026-11",
+                       "mode":  "Backtest",
+                       "symbol":  "ES1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Gold (A+)",
+                       "size":  "1 ES",
+                       "entry":  "7,216.75",
+                       "stop":  "7,233.00",
+                       "exit":  "7,176.00",
+                       "open10":  "7,228.50",
+                       "riskUsd":  250,
+                       "pnlUsd":  625,
+                       "rMultiple":  2.5,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "9:30 fake-out into 7,240 thin yellow tail, 10:00 Open (7,228.50) rejected twice; buffered 16.25-pt SL untouched.",
+                       "lesson":  "NINE STRAIGHT WINS (+40R+ peak)! Price ran +60.75 pts (+3.7R max); logged conservatively at +2.5R TP.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-11-24-01-4h.png",
+                                          "caption":  "Bearish Weekly AMD Framing"
+                                      },
+                                      {
+                                          "src":  "images/2026-11-24-02-exec.png",
+                                          "caption":  "Nine Straight Wins — Buffered SL Untouched (+2.5R)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-11-27-es-1",
+                       "date":  "2026-11-27",
+                       "dayOfWeek":  "Fri",
+                       "month":  "2026-11",
+                       "mode":  "Backtest",
+                       "symbol":  "ES1!",
+                       "bias":  "Bullish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Bronze (B)",
+                       "size":  "1 ES",
+                       "entry":  "7,236.25",
+                       "stop":  "No Bracket SL",
+                       "exit":  "7,246.25+",
+                       "open10":  "7,227.75",
+                       "riskUsd":  250,
+                       "pnlUsd":  -250,
+                       "rMultiple":  -1.0,
+                       "result":  "Loss",
+                       "compliant":  false,
+                       "violation":  "Flipped Bullish -\u003e Bearish \u0026 shorted above green 10:00 Open",
+                       "setupSummary":  "Came in Bullish, got scared by 9:30 dump into 7,227 thin tail, flipped Bearish and shorted above green 10:00 Open.",
+                       "lesson":  "Birth of the Unbreakable Rule: NEVER flip bias mid-morning and NEVER short above a green 10:00 Open!",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-11-27-01-4h.png",
+                                          "caption":  "Original 4H Bullish Read"
+                                      },
+                                      {
+                                          "src":  "images/2026-11-27-02-dump.png",
+                                          "caption":  "9:30 Fake-Out Dump Into Thin Tail"
+                                      },
+                                      {
+                                          "src":  "images/2026-11-27-03-trap.png",
+                                          "caption":  "Shorted Above Green 10:00 Open (7,227.75)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-11-27-es-2",
+                       "date":  "2026-11-27",
+                       "dayOfWeek":  "Fri",
+                       "month":  "2026-11",
+                       "mode":  "Backtest",
+                       "symbol":  "ES1!",
+                       "bias":  "Bullish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Bronze (B)",
+                       "size":  "1 ES",
+                       "entry":  "7,239.25",
+                       "stop":  "No Bracket SL",
+                       "exit":  "7,255.00+",
+                       "open10":  "7,227.75",
+                       "riskUsd":  250,
+                       "pnlUsd":  -250,
+                       "rMultiple":  -1.0,
+                       "result":  "Loss",
+                       "compliant":  false,
+                       "violation":  "Second counter-bias short above green 10:00 Open",
+                       "setupSummary":  "Doubled down short at 7,239.25 fighting both original Bullish bias and green 4H candle.",
+                       "lesson":  "Every single red day in November came from violating the 10:00 Open color rule. Respecting it went 10-for-10!",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-11-27-04-after.png",
+                                          "caption":  "Full Green 4H Rally Proving the Unbreakable Rule"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-12-01-mgc-1",
+                       "date":  "2026-12-01",
+                       "dayOfWeek":  "Tue",
+                       "month":  "2026-12",
+                       "mode":  "Backtest",
+                       "symbol":  "MGC1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Gold (A+)",
+                       "size":  "5 MGC",
+                       "entry":  "3,652.2",
+                       "stop":  "3,659.2",
+                       "exit":  "3,645.2",
+                       "open10":  "3,652.5",
+                       "riskUsd":  350,
+                       "pnlUsd":  350,
+                       "rMultiple":  1.0,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "Solo December opener: clean 5 MGC sniper short at 3,652.2 -\u003e 3,645.2 with exact fixed $350 bracket.",
+                       "lesson":  "Clean, boring execution kicks off a 4-for-4 December Week 1 sweep.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-12-01-01-exec.png",
+                                          "caption":  "Tue Dec 01 Sniper Short (+$350) \u0026 Dec 02 Context"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-12-02-mgc-1",
+                       "date":  "2026-12-02",
+                       "dayOfWeek":  "Wed",
+                       "month":  "2026-12",
+                       "mode":  "Backtest",
+                       "symbol":  "MGC1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Gold (A+)",
+                       "size":  "5 MGC",
+                       "entry":  "3,682.4",
+                       "stop":  "3,689.4",
+                       "exit":  "3,675.4",
+                       "open10":  "3,683.0",
+                       "riskUsd":  350,
+                       "pnlUsd":  350,
+                       "rMultiple":  1.0,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "08:30 spiked into thin yellow tail above Weekly Open (3,684.0) and rejected; sniped short at 3,682.4 -\u003e 3,675.4.",
+                       "lesson":  "Shorting right beneath Weekly Open + 10:00 Open gave immediate downside displacement into thin LVN.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-12-02-01-pre.png",
+                                          "caption":  "Weekly Open Rejection Trap Setup (3,684.0)"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-02-02-4h.png",
+                                          "caption":  "Dec Week 1 4H Chart Showing Tue/Wed/Thu Wins"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-12-03-mgc-1",
+                       "date":  "2026-12-03",
+                       "dayOfWeek":  "Thu",
+                       "month":  "2026-12",
+                       "mode":  "Backtest",
+                       "symbol":  "MGC1!",
+                       "bias":  "Bullish",
+                       "direction":  "Long",
+                       "condition":  "ON Expansion",
+                       "rank":  "Gold (A+)",
+                       "size":  "5 MGC",
+                       "entry":  "3,788.7",
+                       "stop":  "3,781.2",
+                       "exit":  "3,795.7",
+                       "open10":  "3,788.0",
+                       "riskUsd":  350,
+                       "pnlUsd":  350,
+                       "rMultiple":  1.0,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "Identified BOTH Condition #2 (No Wick Yet) and Condition #3 (ON Expansion) solo; bought reclaim of 10:00 Open (3,788.0) for 1:1 TP.",
+                       "lesson":  "100/100 solo execution — price pulled straight back to 3,789 right after tagging the exact 1:1 bracket TP!",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-12-03-01-4h.png",
+                                          "caption":  "4H Context — 3-for-3 Week 1"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-03-02-exec.png",
+                                          "caption":  "1m Reclaim of 10:00 Open -\u003e Exact 1:1 TP (+$350)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-12-04-mgc-1",
+                       "date":  "2026-12-04",
+                       "dayOfWeek":  "Fri",
+                       "month":  "2026-12",
+                       "mode":  "Backtest",
+                       "symbol":  "MGC1!",
+                       "bias":  "Bullish",
+                       "direction":  "Long",
+                       "condition":  "No Wick Yet",
+                       "rank":  "Gold (A+)",
+                       "size":  "5 MGC",
+                       "entry":  "3,751.3",
+                       "stop":  "3,744.3",
+                       "exit":  "3,758.3",
+                       "open10":  "3,749.9",
+                       "riskUsd":  350,
+                       "pnlUsd":  350,
+                       "rMultiple":  1.0,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "9:30 ran straight up with no wick; waited through 10:00–10:25 sweep to 3,736.5, then longed 2x CSPOC + 10:00 Open reclaim with zero drawdown.",
+                       "lesson":  "4-for-4 (100% WR, +$1,400) Week 1 sweep — both Bearish and Bullish days executed calmly with zero chasing.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-12-04-01-4h.png",
+                                          "caption":  "4H Bullish Engulfing off Weekly Open (3,684)"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-04-02-sweep.png",
+                                          "caption":  "10:00–10:25 Lower Wick Sweep Into Thin Yellow Tail"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-04-03-exec.png",
+                                          "caption":  "Zero-Drawdown Reclaim of 10:00 Open (+$350)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-12-09-mgc-1",
+                       "date":  "2026-12-09",
+                       "dayOfWeek":  "Wed",
+                       "month":  "2026-12",
+                       "mode":  "Backtest",
+                       "symbol":  "MGC1!",
+                       "bias":  "Bullish",
+                       "direction":  "Long",
+                       "condition":  "No Wick Yet",
+                       "rank":  "Bronze (B)",
+                       "size":  "5 MGC",
+                       "entry":  "3,811.9",
+                       "stop":  "3,804.9",
+                       "exit":  "3,818.9",
+                       "open10":  "3,817.7",
+                       "riskUsd":  350,
+                       "pnlUsd":  350,
+                       "rMultiple":  1.0,
+                       "result":  "Win",
+                       "compliant":  false,
+                       "violation":  "Rule Watch: bought while HUD flashed CLASH below red 10:00 Open",
+                       "setupSummary":  "Caught a +$350 bounce right into 10:00 Open (3,817.7) ceiling just before Gold topped and dumped to 3,660.",
+                       "lesson":  "Paid in Replay, but flagged non-compliant: NEVER buy beneath a red 10:00 Open during CLASH live — this was the exact macro top!",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-12-09-01-exec.png",
+                                          "caption":  "Escaped Into 10:00 Open Ceiling During Red CLASH"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-12-10-mgc-1",
+                       "date":  "2026-12-10",
+                       "dayOfWeek":  "Thu",
+                       "month":  "2026-12",
+                       "mode":  "Backtest",
+                       "symbol":  "MGC1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Gold (A+)",
+                       "size":  "3 MGC",
+                       "entry":  "3,782.6",
+                       "stop":  "3,791.0",
+                       "exit":  "3,770.8",
+                       "open10":  "3,789.2",
+                       "riskUsd":  252,
+                       "pnlUsd":  354,
+                       "rMultiple":  1.4,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "9:30 upper wick already printed at 3,812; front-ran OVAL (3,784.4) resistance under red 10:00 Open for +118 ticks.",
+                       "lesson":  "When the trap wick already printed before 10:00, simply short the clean retest below 10:00 Open while 4H is solid red.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-12-10-01-4h.png",
+                                          "caption":  "4H Failed Breakout Above 3,840 -\u003e Below Weekly Open"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-10-02-exec.png",
+                                          "caption":  "Easy Money: Front-Ran OVAL Under Red 10:00 Open (+118t)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-12-11-mgc-0",
+                       "date":  "2026-12-11",
+                       "dayOfWeek":  "Fri",
+                       "month":  "2026-12",
+                       "mode":  "Backtest",
+                       "symbol":  "MGC1!",
+                       "bias":  "Bearish",
+                       "direction":  "None",
+                       "condition":  "No Wick Yet",
+                       "rank":  "No Trade",
+                       "size":  "0",
+                       "entry":  "—",
+                       "stop":  "—",
+                       "exit":  "—",
+                       "open10":  "3,710.8",
+                       "riskUsd":  0,
+                       "pnlUsd":  0,
+                       "rMultiple":  0.0,
+                       "result":  "No Trade",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "9:30 crashed -40 pts straight down (No Wick Yet); 10:22 reclaimed 10:00 Open (3,710.8) and NEVER returned below.",
+                       "lesson":  "Live proof of \u0027what if it never comes back?\u0027: HUD flashed CLASH — HANDS OFF! -\u003e 0 trades, $0 lost while shorts got squeezed to 3,733+!",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-12-11-01-4h.png",
+                                          "caption":  "4H Bearish Below Weekly Open"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-11-02-saved.png",
+                                          "caption":  "Obeyed CLASH — Dodged Full Short Squeeze ($0 Lost)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-12-18-gc-1",
+                       "date":  "2026-12-18",
+                       "dayOfWeek":  "Fri",
+                       "month":  "2026-12",
+                       "mode":  "Backtest",
+                       "symbol":  "GC1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Silver (A)",
+                       "size":  "1 GC (Wrong Contract)",
+                       "entry":  "3,650.4",
+                       "stop":  "No Bracket SL",
+                       "exit":  "3,662.3",
+                       "open10":  "3,650.5",
+                       "riskUsd":  350,
+                       "pnlUsd":  -1190,
+                       "rMultiple":  -1.0,
+                       "result":  "Loss",
+                       "compliant":  false,
+                       "violation":  "Loaded full-size GC1! ($100/pt) instead of MGC1! ($10/pt) + No SL",
+                       "setupSummary":  "Valid 10:40 A+ short attempt under 10:00 Open (3,650.5), squeezed by triple higher lows at CSVAL (3,648.5).",
+                       "lesson":  "Valid A+ setups still lose ~30% of the time — ALWAYS verify Micro contract (MGC1!) and hard $350 bracket SL before clicking!",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-12-18-01-loss.png",
+                                          "caption":  "Full-Size GC1! Squeeze Without Bracket SL (-$1,190)"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-18-02-1m.png",
+                                          "caption":  "1m Zoom: Valid 10:40 A+ Attempt Defeated by Triple Higher Lows"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-12-22-mes-live-1",
+                       "date":  "2026-12-22",
+                       "dayOfWeek":  "Tue",
+                       "month":  "2026-12",
+                       "mode":  "Live",
+                       "symbol":  "MES1!",
+                       "bias":  "Bullish",
+                       "direction":  "Long",
+                       "condition":  "Trap Set",
+                       "rank":  "Gold (A+)",
+                       "size":  "10 MES",
+                       "entry":  "7,370.75",
+                       "stop":  "7,366.50",
+                       "exit":  "7,380.00",
+                       "open10":  "7,370.50",
+                       "riskUsd":  350,
+                       "pnlUsd":  462.5,
+                       "rMultiple":  1.3,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "First live Gold Cloth trade! 08:30 swept Monday low (7,368) \u0026 reclaimed Weekly Open (7,380). Sat through 10:00 flush to 7,357 obeying CLASH + NO FLIP, then sniped 10:00 Open reclaim (7,370.75 -\u003e 7,380.00) with ZERO ticks drawdown.",
+                       "lesson":  "Patience through CLASH + refusing to flip Bearish at 7,360 turned a trap morning into +$462.50 real money. Next polish: tighten sizing to 7-8 MES (\u003c= $350 buffered SL) and run Tradovate Group Trade.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-12-22-01-4h.png",
+                                          "caption":  "9:16 AM — 4H Weekly AMD Sweep \u0026 Reclaim Above 7,380"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-22-02-base.png",
+                                          "caption":  "9:54 AM — Clean D-Shape Base Around 2x OVAL + CSPOC"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-22-03-clash.png",
+                                          "caption":  "10:01 AM — Saved by Waiting for 10:00 Close \u0026 CLASH"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-22-04-wick.png",
+                                          "caption":  "10:14 AM — Deep Yellow Tail to 7,357 Forming 4H Lower Wick"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-22-05-exec.png",
+                                          "caption":  "10:28 AM — Sniper Long @ 7,370.75 -\u003e 7,380.00 (+$462.50, 0 MAE)"
+                                      }
+                                  ]
+                   }
+               ]
+};

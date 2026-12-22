@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>✦ GOLD CLOTH — AMT × VP Backtest & Live Archive</title>
+  <meta name="description" content="Personal Auction Market Theory & Volume Profile backtesting and live futures trading archive." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- TOP NAVIGATION -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-crest" aria-hidden="true">✦</span>
+        <div>
+          <div class="brand-title">GOLD CLOTH</div>
+          <div class="brand-sub">AMT × VP BACKTEST &amp; LIVE ARCHIVE</div>
+        </div>
+      </div>
+
+      <nav class="mode-switch" aria-label="Session Mode Filter">
+        <button class="mode-btn active" data-mode="All">All Sessions</button>
+        <button class="mode-btn" data-mode="Backtest">Backtest</button>
+        <button class="mode-btn" data-mode="Live">Live</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button id="openPlaybookBtn" class="btn btn-ghost">Playbook</button>
+        <button id="openLogBtn" class="btn btn-gold">+ Log Trade</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- STATUS RIBBON -->
+    <div class="status-ribbon">
+      <div class="status-left">
+        <span class="pulse-dot"></span>
+        <span id="strategyMeta">Gold Cloth v2 · Tue–Fri · 10:00–11:30 ET</span>
+      </div>
+      <div class="status-right">
+        <span id="lastUpdatedBadge" class="mono muted">Last Commit Sync: —</span>
+      </div>
+    </div>
+
+    <!-- KPI COMMAND STRIP -->
+    <section class="kpi-grid" id="kpiGrid" aria-label="Key Performance Metrics">
+      <!-- Populated dynamically by app.js -->
+    </section>
+
+    <!-- ANALYTICS ROW: EQUITY CURVE + BREAKDOWN -->
+    <section class="analytics-grid">
+      <article class="panel panel-chart">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Cumulative Equity Curve</h2>
+            <p class="panel-subtitle" id="chartSubtitle">Click any session node to open its full visual breakdown</p>
+          </div>
+          <div class="segmented" role="tablist" aria-label="Chart Metric">
+            <button class="seg-btn active" data-metric="r">R-Multiple</button>
+            <button class="seg-btn" data-metric="usd">$ P&amp;L</button>
+          </div>
+        </div>
+        <div class="chart-wrap" id="equityChartWrap">
+          <svg id="equityChart" class="equity-svg" viewBox="0 0 820 290" preserveAspectRatio="none"></svg>
+          <div id="chartTooltip" class="chart-tooltip hidden"></div>
+        </div>
+        <div class="chart-legend">
+          <span><i class="dot dot-win"></i>Win</span>
+          <span><i class="dot dot-loss"></i>Loss</span>
+          <span><i class="dot dot-nt"></i>No-Trade Dodge</span>
+          <span><i class="dot dot-live"></i>Live Execution</span>
+        </div>
+      </article>
+
+      <article class="panel panel-breakdown">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Edge Attribution</h2>
+            <p class="panel-subtitle">Where the expectancy actually lives</p>
+          </div>
+          <div class="segmented segmented-sm" role="tablist" aria-label="Breakdown Group">
+            <button class="seg-btn active" data-group="month">Month</button>
+            <button class="seg-btn" data-group="condition">10:00</button>
+            <button class="seg-btn" data-group="symbol">Market</button>
+            <button class="seg-btn" data-group="armor">Armor</button>
+          </div>
+        </div>
+        <div id="breakdownList" class="breakdown-list">
+          <!-- Populated dynamically -->
+        </div>
+      </article>
+    </section>
+
+    <!-- ACTIVITY CALENDAR HEATMAP -->
+    <section class="panel panel-calendar">
+      <div class="panel-header">
+        <div>
+          <h2 class="panel-title">Session Cadence &amp; Daily Log</h2>
+          <p class="panel-subtitle">Tue–Fri strike days across Oct–Dec 2026 · Mondays intentionally shaded OFF</p>
+        </div>
+        <div class="calendar-legend">
+          <span><i class="cal-swatch sw-off"></i>Mon / No Data</span>
+          <span><i class="cal-swatch sw-nt"></i>0R Dodge</span>
+          <span><i class="cal-swatch sw-loss"></i>Red</span>
+          <span><i class="cal-swatch sw-win"></i>Win</span>
+          <span><i class="cal-swatch sw-gold"></i>3R+ / Live</span>
+        </div>
+      </div>
+      <div id="calendarGrid" class="calendar-months"></div>
+    </section>
+
+    <!-- FILTERABLE TRADE LEDGER -->
+    <section class="panel panel-ledger">
+      <div class="ledger-top">
+        <div>
+          <h2 class="panel-title">Trade Archive</h2>
+          <p class="panel-subtitle" id="ledgerCount">Showing all sessions</p>
+        </div>
+        <div class="ledger-controls">
+          <div class="pill-group" id="monthPills">
+            <button class="pill active" data-month="All">All</button>
+            <button class="pill" data-month="2026-10">Oct</button>
+            <button class="pill" data-month="2026-11">Nov</button>
+            <button class="pill" data-month="2026-12">Dec</button>
+          </div>
+          <select id="symbolFilter" class="select-input" aria-label="Filter by Symbol">
+            <option value="All">All Markets</option>
+          </select>
+          <select id="resultFilter" class="select-input" aria-label="Filter by Result">
+            <option value="All">All Results</option>
+            <option value="Win">Wins Only</option>
+            <option value="Loss">Losses Only</option>
+            <option value="No Trade">No-Trade Dodges</option>
+          </select>
+          <select id="complianceFilter" class="select-input" aria-label="Filter by Rule Compliance">
+            <option value="All">All Rules</option>
+            <option value="Clean">Armor Obeyed ✓</option>
+            <option value="Violation">Rule Violations !</option>
+          </select>
+          <input id="searchInput" type="search" class="search-input" placeholder="Search symbol, setup, lesson..." />
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="ledger-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Market</th>
+              <th>Bias / 10:00</th>
+              <th>Execution</th>
+              <th class="num">Return (R)</th>
+              <th class="num">P&amp;L ($)</th>
+              <th>Armor</th>
+              <th class="num">Charts</th>
+            </tr>
+          </thead>
+          <tbody id="ledgerBody"></tbody>
+        </table>
+      </div>
+      <div id="emptyState" class="empty-state hidden">
+        No sessions match your current filter. Try resetting the filters above.
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>✦ GOLD CLOTH · <em>"Burn your cosmo only when the setup is obvious."</em></span>
+      <span class="mono muted">Hosted on GitHub Pages · Daily Commit Ready</span>
+    </div>
+  </footer>
+
+  <!-- SLIDE-OVER: TRADE DETAIL DRAWER -->
+  <div id="drawerBackdrop" class="backdrop hidden" aria-hidden="true"></div>
+  <aside id="tradeDrawer" class="drawer hidden" aria-label="Trade Breakdown">
+    <div class="drawer-header">
+      <div>
+        <div class="drawer-badges" id="drawerBadges"></div>
+        <h2 class="drawer-title" id="drawerTitle">—</h2>
+      </div>
+      <div class="drawer-head-actions">
+        <button id="copyDiscordBtn" class="btn btn-outline-gold btn-sm">Copy Discord</button>
+        <button id="closeDrawerBtn" class="icon-btn" aria-label="Close drawer">✕</button>
+      </div>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <!-- SLIDE-OVER: LOG NEW TRADE -->
+  <aside id="logDrawer" class="drawer hidden" aria-label="Log New Trade">
+    <div class="drawer-header">
+      <div>
+        <div class="drawer-badges"><span class="badge badge-gold">DAILY COMMIT BUILDER</span></div>
+        <h2 class="drawer-title">Log Session</h2>
+      </div>
+      <button id="closeLogBtn" class="icon-btn" aria-label="Close log form">✕</button>
+    </div>
+    <div class="drawer-body">
+      <p class="form-hint">
+        Add today's backtest or live session to preview it instantly on the curve, then download <code>data/trades.json</code> and run <code>.\daily-commit.ps1</code> to push live to GitHub.
+      </p>
+      <form id="logTradeForm" class="trade-form">
+        <div class="form-grid">
+          <label>
+            <span>Date</span>
+            <input type="date" name="date" required />
+          </label>
+          <label>
+            <span>Mode</span>
+            <select name="mode">
+              <option value="Backtest">Backtest</option>
+              <option value="Live">Live</option>
+            </select>
+          </label>
+          <label>
+            <span>Symbol</span>
+            <input type="text" name="symbol" value="MES1!" required />
+          </label>
+          <label>
+            <span>4H Bias</span>
+            <select name="bias">
+              <option value="Bullish">Bullish</option>
+              <option value="Bearish">Bearish</option>
+              <option value="Balance">Balance</option>
+            </select>
+          </label>
+          <label>
+            <span>Direction</span>
+            <select name="direction">
+              <option value="Long">Long</option>
+              <option value="Short">Short</option>
+              <option value="None">None (No Trade)</option>
+            </select>
+          </label>
+          <label>
+            <span>10:00 Condition</span>
+            <select name="condition">
+              <option value="Trap Set">1. Trap Set</option>
+              <option value="No Wick Yet">2. No Wick Yet</option>
+              <option value="ON Expansion">3. ON Expansion</option>
+              <option value="Invalidated">4. Invalidated</option>
+            </select>
+          </label>
+          <label>
+            <span>Result</span>
+            <select name="result">
+              <option value="Win">Win</option>
+              <option value="Loss">Loss</option>
+              <option value="No Trade">No Trade (0R Dodge)</option>
+            </select>
+          </label>
+          <label>
+            <span>Armor Rank</span>
+            <select name="rank">
+              <option value="Gold (A+)">Gold (A+)</option>
+              <option value="Silver (A)">Silver (A)</option>
+              <option value="Bronze (B)">Bronze (B)</option>
+              <option value="No Trade">No Trade</option>
+            </select>
+          </label>
+          <label>
+            <span>Size</span>
+            <input type="text" name="size" placeholder="7 MES / 5 MGC" value="7 MES" />
+          </label>
+          <label>
+            <span>10:00 Open</span>
+            <input type="text" name="open10" placeholder="7,370.50" />
+          </label>
+          <label>
+            <span>Entry Price</span>
+            <input type="text" name="entry" placeholder="7,370.75" />
+          </label>
+          <label>
+            <span>Stop Loss</span>
+            <input type="text" name="stop" placeholder="7,361.00" />
+          </label>
+          <label>
+            <span>Exit Price</span>
+            <input type="text" name="exit" placeholder="7,385.00" />
+          </label>
+          <label>
+            <span>Risk ($)</span>
+            <input type="number" name="riskUsd" step="0.5" value="350" />
+          </label>
+          <label>
+            <span>P&amp;L ($)</span>
+            <input type="number" name="pnlUsd" step="0.5" placeholder="350" required />
+          </label>
+          <label>
+            <span>Return (R)</span>
+            <input type="number" name="rMultiple" step="0.1" placeholder="1.0" required />
+          </label>
+        </div>
+
+        <label class="checkbox-row">
+          <input type="checkbox" name="compliant" checked />
+          <span>Obeyed Gold Cloth Rules (10:00 Open color + Hard Bracket SL + No Flip)</span>
+        </label>
+
+        <label id="violationField" class="hidden">
+          <span>Violation / Leak</span>
+          <input type="text" name="violation" placeholder="e.g., Shorted above green 10:00 Open" />
+        </label>
+
+        <label>
+          <span>Setup &amp; Auction Breakdown</span>
+          <textarea name="setupSummary" rows="3" placeholder="What did 9:30 and 10:00 do? Where was the stacked VP?"></textarea>
+        </label>
+
+        <label>
+          <span>Key Lesson</span>
+          <textarea name="lesson" rows="2" placeholder="One clear takeaway to lock in for tomorrow..."></textarea>
+        </label>
+
+        <label>
+          <span>Image Filenames in <code>images/</code> (comma-separated, optional)</span>
+          <input type="text" name="images" placeholder="2026-12-23-01-4h.png, 2026-12-23-02-exec.png" />
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-gold">Add to Preview</button>
+          <button type="button" id="downloadJsonBtn" class="btn btn-outline-gold">Download trades.json</button>
+        </div>
+        <div id="logFeedback" class="form-feedback hidden"></div>
+      </form>
+    </div>
+  </aside>
+
+  <!-- MODAL: GOLD CLOTH PLAYBOOK -->
+  <div id="playbookModal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Gold Cloth Playbook">
+    <div class="modal-card">
+      <div class="drawer-header">
+        <div>
+          <div class="drawer-badges"><span class="badge badge-gold">PLAYBOOK V2</span></div>
+          <h2 class="drawer-title">✦ THE GOLD CLOTH</h2>
+        </div>
+        <button id="closePlaybookBtn" class="icon-btn" aria-label="Close playbook">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="rule-callout">
+          <strong>UNBREAKABLE 10:00 OPEN RULE:</strong> Never short above a green <code>10:00 Open</code> (4H green). Never long below a red <code>10:00 Open</code> (4H red). When the HUD flashes <code>CLASH — HANDS OFF!</code> do not click.
+        </div>
+
+        <h3 class="subhead">Helmet — The 4 Exact 10:00 AM Conditions</h3>
+        <div class="playbook-table-wrap">
+          <table class="playbook-table">
+            <thead>
+              <tr>
+                <th>Condition (9:30 → 10:00)</th>
+                <th>Trap Done?</th>
+                <th>Exact Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>1. Trap Already Set</strong><br><span class="muted">9:30 pushed against bias into thin yellow LVN</span></td>
+                <td><span class="tag tag-win">Yes</span></td>
+                <td>Wait for close across <code>10:00 Open</code> → Limit at <code>10:00 Open</code> / stacked VP → hold <code>2.5R–4R</code></td>
+              </tr>
+              <tr>
+                <td><strong>2. No Wick Yet</strong><br><span class="muted">9:30 ran straight with bias, zero pullback</span></td>
+                <td><span class="tag tag-warn">No</span></td>
+                <td>Don't chase at <code>10:00</code>! Wait for <code>10:00</code> to print its wick into 9:30 Value → enter reclaim of <code>10:00 Open</code></td>
+              </tr>
+              <tr>
+                <td><strong>3. Overnight Expansion</strong><br><span class="muted">Overnight already burned &gt;80–150 pts</span></td>
+                <td><span class="tag tag-warn">Low Fuel</span></td>
+                <td>Take clean <code>1:1</code> internal scalp (<code>OVAH</code>/<code>OVAL</code>) or skip NY</td>
+              </tr>
+              <tr>
+                <td><strong>4. Bias Invalidated</strong><br><span class="muted">Vertical move against bias slicing Weekly Open</span></td>
+                <td><span class="tag tag-loss">Dead</span></td>
+                <td><code>NO TRADE (0.0R)</code>. Never catch a falling knife</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="armor-grid">
+          <div class="armor-item">
+            <h4>Chest &amp; Belt — Entry</h4>
+            <p>2+ stacked levels within 8 ticks (O / PD / CS <code>VAH·POC·VAL</code>, <code>VWAP</code>, <code>10:00 O</code>). Limit at the edge (+1.5pt front-run on MES, +0.5 on MGC). Never buy thin yellow air.</p>
+          </div>
+          <div class="armor-item">
+            <h4>Shield — Fixed Risk</h4>
+            <p>Window: <code>10:00–11:30 ET</code>. Fixed <code>$350</code> max risk per trade using Micros (<code>5–7 MES</code>, <code>5–6 MGC</code>) buffered 2–3 pts past the true swing wick. Hard bracket SL + TP attached on entry.</p>
+          </div>
+          <div class="armor-item">
+            <h4>Wings — Discipline</h4>
+            <p><strong>No Mondays</strong> (observe only; strike Tue–Fri). Watch <code>MES</code> + <code>MGC</code>, trade ONLY the one cleanest chart. Max 2 trades · <code>$700</code> daily lockout · <strong>No mid-session bias flip.</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FULLSCREEN IMAGE LIGHTBOX -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Chart Viewer">
+    <button id="lbClose" class="lb-close" aria-label="Close viewer">✕</button>
+    <button id="lbPrev" class="lb-nav lb-prev" aria-label="Previous chart">‹</button>
+    <figure class="lb-figure">
+      <img id="lbImg" src="" alt="" />
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+    <button id="lbNext" class="lb-nav lb-next" aria-label="Next chart">›</button>
+  </div>
+
+  <!-- Fallback data for direct file:// opening; GitHub Pages / localhost fetches fresh data/trades.json -->
+  <script src="data/trades.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
