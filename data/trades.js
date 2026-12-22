@@ -1096,7 +1096,7 @@ window.GOLD_CLOTH_DATA = {
                        "direction":  "Long",
                        "condition":  "Trap Set",
                        "rank":  "Gold (A+)",
-                       "size":  "10 MES",
+                       "size":  "10 MES (50K Funded)",
                        "entry":  "7,370.75",
                        "stop":  "7,366.50",
                        "exit":  "7,380.00",
@@ -1129,6 +1129,68 @@ window.GOLD_CLOTH_DATA = {
                                       {
                                           "src":  "images/2026-12-22-05-exec.png",
                                           "caption":  "10:28 AM — Sniper Long @ 7,370.75 -\u003e 7,380.00 (+$462.50, 0 MAE)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-12-22-mes-live-2",
+                       "date":  "2026-12-22",
+                       "dayOfWeek":  "Tue",
+                       "month":  "2026-12",
+                       "mode":  "Live",
+                       "symbol":  "MES1!",
+                       "bias":  "Bullish",
+                       "direction":  "Long",
+                       "condition":  "Trap Set",
+                       "rank":  "Silver (A)",
+                       "size":  "10 MES (25K Eval #1)",
+                       "entry":  "7,380.25",
+                       "stop":  "7,373.25",
+                       "exit":  "7,384.50",
+                       "open10":  "7,370.50",
+                       "riskUsd":  350,
+                       "pnlUsd":  202.5,
+                       "rMultiple":  0.6,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "25K Eval #1 live continuation long on Weekly Open (7,380.00) retest at 10:19 while 4H held bright green above 10:00 Open. Locked +4.25 pts (+$202.50 net after fees) right beneath 2x CSVAH + VWAP (7,386) resistance before the 10:35 reversal.",
+                       "lesson":  "Smart profit-taking right under 7,386 resistance before MES dumped back to 7,367.75. Next step: enable Tradovate Group Trade so one single A+ fill at 7,370.75 mirrors across all 3 accounts automatically.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-12-22-eval1-exec.png",
+                                          "caption":  "25K Eval #1 — Long 10 MES @ 7,380.25 -\u003e 7,384.50 (+$202.50 Net)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-12-22-mes-live-3",
+                       "date":  "2026-12-22",
+                       "dayOfWeek":  "Tue",
+                       "month":  "2026-12",
+                       "mode":  "Live",
+                       "symbol":  "MES1!",
+                       "bias":  "Bullish",
+                       "direction":  "Long",
+                       "condition":  "Trap Set",
+                       "rank":  "Silver (A)",
+                       "size":  "10 MES (25K Eval #2)",
+                       "entry":  "7,380.00",
+                       "stop":  "7,373.00",
+                       "exit":  "7,385.50",
+                       "open10":  "7,370.50",
+                       "riskUsd":  350,
+                       "pnlUsd":  265.0,
+                       "rMultiple":  0.8,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "25K Eval #2 live continuation long filled to the exact tick at Weekly Open (7,380.00) and exited at 7,385.50 (+5.50 pts / +$265.00 net after fees) right beneath 2x CSVAH + VWAP (7,386) before the entire morning move reversed.",
+                       "lesson":  "3-for-3 green accounts on Day 1 Live (+$930.00 combined across 50K Funded + two 25K Evals)! Connecting all accounts via Tradovate Group Trade will keep every account on the exact same A+ entry.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-12-22-eval2-exec.png",
+                                          "caption":  "25K Eval #2 — Long 10 MES @ 7,380.00 -\u003e 7,385.50 (+$265.00 Net)"
                                       }
                                   ]
                    }
