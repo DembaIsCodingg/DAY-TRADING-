@@ -622,6 +622,10 @@
         <p>${escapeHtml(t.setupSummary)}</p>
       </div>
 
+      ${t.didGood ? `<div class="note-box note-good"><h4>✓ What I Did Good</h4><p>${escapeHtml(t.didGood)}</p></div>` : ""}
+      ${t.whyLost ? `<div class="note-box note-lost"><h4>✕ Why It Lost / Heat Note</h4><p>${escapeHtml(t.whyLost)}</p></div>` : ""}
+      ${t.improveNext ? `<div class="note-box note-improve"><h4>✦ What To Do Better Next Time</h4><p>${escapeHtml(t.improveNext)}</p></div>` : ""}
+
       <div class="note-box">
         <h4>Key Lesson Locked In</h4>
         <p>${escapeHtml(t.lesson)}</p>
@@ -643,15 +647,19 @@
   }
 
   function buildDiscordMarkdown(t) {
-    return [
+    const lines = [
       `**${t.dayOfWeek} ${t.date} — \`${t.symbol}\` ${t.mode} ${t.direction} (${fmtUsd(t.pnlUsd)} | ${fmtR(t.rMultiple)}) — ${t.result.toUpperCase()}**`,
       ``,
       `**4H Framing:** ${t.bias} · **10:00 Condition:** ${t.condition} · **Rank:** ${t.rank}`,
       `**Execution:** ${t.direction} \`${t.size}\` @ \`${t.entry}\` → \`${t.exit}\` (SL \`${t.stop}\` · 10:00 Open \`${t.open10 || "—"}\`)`,
-      `**Setup:** ${t.setupSummary}`,
-      `**Lesson:** ${t.lesson}`,
-      !t.compliant && t.violation ? `**Rule Alert:** ${t.violation}` : `**Gold Cloth Armor:** ✓ Obeyed`
-    ].join("\n");
+      `**Setup:** ${t.setupSummary}`
+    ];
+    if (t.didGood) lines.push(`**What I Did Good:** ${t.didGood}`);
+    if (t.whyLost) lines.push(`**Why It Lost:** ${t.whyLost}`);
+    if (t.improveNext) lines.push(`**What To Do Better:** ${t.improveNext}`);
+    lines.push(`**Lesson:** ${t.lesson}`);
+    lines.push(!t.compliant && t.violation ? `**Rule Alert:** ${t.violation}` : `**Gold Cloth Armor:** ✓ Obeyed`);
+    return lines.join("\n");
   }
 
   // ---------- LIGHTBOX ----------

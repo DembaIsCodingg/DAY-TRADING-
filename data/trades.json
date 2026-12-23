@@ -4,7 +4,7 @@
                  "subtitle":  "AMT × Volume Profile Backtest \u0026 Live Archive",
                  "owner":  "Demba Soumare",
                  "strategyVersion":  "Gold Cloth v2 (4H Framing × AMT/VP)",
-                 "lastUpdated":  "2026-12-22",
+                 "lastUpdated":  "2026-12-23",
                  "defaultRiskUsd":  350,
                  "dailyLockoutUsd":  700
              },
@@ -1191,6 +1191,132 @@
                                       {
                                           "src":  "images/2026-12-22-eval2-exec.png",
                                           "caption":  "25K Eval #2 — Long 10 MES @ 7,380.00 -\u003e 7,385.50 (+$265.00 Net)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-12-23-mgc-live-1",
+                       "date":  "2026-12-23",
+                       "dayOfWeek":  "Wed",
+                       "month":  "2026-12",
+                       "mode":  "Live",
+                       "symbol":  "MGC1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Silver (A)",
+                       "size":  "8 MGC + 3 MGC (50K Funded)",
+                       "entry":  "3,593.3 / 3,592.8",
+                       "stop":  "3,598.0 / 3,596.3",
+                       "exit":  "3,598.0 / 3,596.3",
+                       "open10":  "3,596.6",
+                       "riskUsd":  350,
+                       "pnlUsd":  -497.6,
+                       "rMultiple":  -1.4,
+                       "result":  "Loss",
+                       "compliant":  false,
+                       "violation":  "Entered 1.7 pts early leaving 0.0-pt stop buffer past 3,598.4 wick; manually closed Trade #2 early in fear at 3,596.3",
+                       "setupSummary":  "Picked MGC1! Bearish over choppy MES1!. 9:45 PMI news trapped buyers right at 3,606.5 (OVAL) and 10:02 rejected 2x CSPOC+10:00 O (3,596.6). Got teased by 2 ticks on the initial 10:03 flush to 3,581.5, then shorted 8 MGC @ 3,593.3 on the bounce (clipped at 3,598.0 on the 10:44 sweep to 3,598.6) and manually closed a 3 MGC re-entry early at 3,596.3 right before Gold dropped to 3,589.4.",
+                       "didGood":  "100/100 market selection \u0026 directional read (picked MGC1! Bearish over choppy MES1!, called the exact 3,606.5 OVAL trap). Zero clicks before 10:00 AM, zero chasing when teased at 3,589.0, kept hard bracket SL attached on Trade #1, and obeyed the Max-2 Wings lockout at -$497.60 (well inside $700 daily limit, leaving the 50K Funded virtually breakeven at -$35 on the week!).",
+                       "whyLost":  "1) Entered at 3,593.3 instead of the true upper edge (3,595.0) beneath 10:00 Open (3,596.6) — stealing 1.7 pts of stop buffer so 3,598.0 got tagged by 2 ticks on the 10:44 stop-run (3,598.6). 2) On Trade #2 (3 MGC @ 3,592.8), adrenaline made me panic-close at 3,596.3 right under 10:00 Open resistance one minute before it dropped back to 3,592.",
+                       "improveNext":  "1) Front-run developing CSVAL by 0.5 pts on MGC so the initial A+ flush doesn\u0027t tease by 2 ticks. 2) Wait for the true upper edge near 10:00 Open (like Account #3\u0027s 3,595.0) so SL sits cleanly buffered past the swing wick (3,599.3+). 3) Never manually close a live bracket out of fear. 4) Set up Tradovate Group Trade so one clean A+ fill mirrors across all 3 accounts.",
+                       "lesson":  "Better entry = wider stop buffer for the exact same $350 risk. Account #3 proved the exact same idea paid +$380.80 when entered at 3,595.0 with a buffered 3,599.3 stop!",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-12-23-01-trap.png",
+                                          "caption":  "9:48 AM — 9:45 PMI News Spiked \u0026 Rejected 3,606.5 (OVAL) to the Tick"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-23-02-tease.png",
+                                          "caption":  "10:15 AM — Teased by 2 Ticks on Developing CSVAL Before Flush to 3,581.5"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-23-03-50k-stop.png",
+                                          "caption":  "10:43 AM — 50K Funded Clipped at 3,598.0 (0.0 Buffer) on 3,598.6 Stop-Run"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-23-04-50k-final.png",
+                                          "caption":  "11:00 AM — 50K Funded Final Summary (-$497.60 Net) \u0026 Max-2 Lockout Enforced"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-12-23-mgc-live-2",
+                       "date":  "2026-12-23",
+                       "dayOfWeek":  "Wed",
+                       "month":  "2026-12",
+                       "mode":  "Live",
+                       "symbol":  "MGC1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Silver (A)",
+                       "size":  "7 MGC (25K Eval #1)",
+                       "entry":  "3,593.4",
+                       "stop":  "3,598.4",
+                       "exit":  "3,598.4",
+                       "open10":  "3,596.6",
+                       "riskUsd":  350,
+                       "pnlUsd":  -425.4,
+                       "rMultiple":  -1.2,
+                       "result":  "Loss",
+                       "compliant":  false,
+                       "violation":  "Entered 1.6 pts early at 3,593.4 leaving zero buffer past the 3,598.4 wick tip — clipped by 2 ticks on 3,598.6 sweep",
+                       "setupSummary":  "25K Eval #1 short 7 MGC @ 3,593.4 (after a tiny -$56 early fill at 3,589.5 -\u003e 3,590.3). Reached +$189 open profit before the 10:44 stop-run wicked to 3,598.6, tagging the exact 3,598.4 stop by 2 ticks before Gold flushed to 3,589.4.",
+                       "didGood":  "Kept hard bracket SL intact at 3,598.4 without widening it, stayed disciplined after the stop-out with ZERO revenge Trade #2 on this account, and kept the account completely safe inside drawdown limits.",
+                       "whyLost":  "Placed SL directly ON the 10:02 wick tip (3,598.4) with 0.0 buffer because entering early at 3,593.4 ate 1.6 pts of risk room. The 10:44 sweep hit 3,598.6 — just 2 ticks past the stop — then immediately reversed down to TP.",
+                       "improveNext":  "Always buffer stops at least 1.0–1.5 pts past the swing wick (3,599.3+) and wait for the true upper edge under 10:00 Open instead of clicking mid-range. Enable Tradovate Group Trade so all accounts share one single sniper entry.",
+                       "lesson":  "A stop sitting directly ON a wick tip is liquidity, not protection. Account #3 survived the exact same candle by 0.7 pts and hit full TP!",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-12-23-eval1-01-mid.png",
+                                          "caption":  "10:35 AM — 25K Eval #1 Short 7 MGC @ 3,593.4 (+$189 Open, Zero-Buffer SL 3,598.4)"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-23-eval1-02-final.png",
+                                          "caption":  "11:14 AM — 25K Eval #1 Final Account Summary (-$425.40 Net, Zero Revenge Trades)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-12-23-mgc-live-3",
+                       "date":  "2026-12-23",
+                       "dayOfWeek":  "Wed",
+                       "month":  "2026-12",
+                       "mode":  "Live",
+                       "symbol":  "MGC1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Gold (A+)",
+                       "size":  "7 MGC (25K Eval #2)",
+                       "entry":  "3,595.0",
+                       "stop":  "3,599.3",
+                       "exit":  "3,589.4",
+                       "open10":  "3,596.6",
+                       "riskUsd":  301,
+                       "pnlUsd":  380.8,
+                       "rMultiple":  1.1,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "Pure Gold Cloth blueprint! Sniped Short 7 MGC @ 3,595.0 on the exact 10:32 upper-edge bounce beneath 10:00 Open (3,596.6), buffered SL at 3,599.3 (+0.9 pts above 10:02 wick), survived the 10:44 stop-run (3,598.6) by 0.7 pts, and held calmly as 10:00 Open rejected 4 straight times until 11:12 tagged 3,589.4 TP to the exact single tick (+$380.80 net; equity now $26,118.40!).",
+                       "didGood":  "10/10 textbook execution from start to finish: waited for the true upper edge (3,595.0), placed a real buffered hard SL (3,599.3) past the 3,598.4 wick for only $301 risk, kept ice-cold hands off the mouse through 45 minutes of chop \u0026 the 10:44 sweep, and front-ran CSVAL (3,587.6) with TP at 3,589.4 — filled to the exact tick!",
+                       "whyLost":  "No loss — survived +3.6 pts of heat during the 10:44 stop-run solely because of the buffered stop (3,599.3) bought by entering at the true edge (3,595.0).",
+                       "improveNext":  "Replicate THIS exact execution across all 3 accounts simultaneously via Tradovate Group Trade — this one setup alone would have paid +$1,142+ across all 3 accounts today!",
+                       "lesson":  "25K Eval #2 is now at $26,118.40 (+$1,118+ toward passing funded). True edge entry + buffered stop + hands off the bracket = unbeatable edge.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-12-23-eval2-01-open.png",
+                                          "caption":  "10:36 AM — Sniper Fill Short 7 MGC @ 3,595.0 (+$231 Open, Buffered SL 3,599.3)"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-23-eval2-02-survived.png",
+                                          "caption":  "10:51 AM — Buffered SL (3,599.3) Survived 3,598.6 Double-Purge Sweep by 0.7 pts!"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-23-eval2-03-tp.png",
+                                          "caption":  "11:12 AM — Tagged 3,589.4 TP to the Exact Single Tick (+$380.80 Net, Equity $26,118.40)"
                                       }
                                   ]
                    }

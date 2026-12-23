@@ -990,6 +990,24 @@ body {
   line-height: 1.55;
 }
 
+.note-box.note-good {
+  border-color: rgba(34, 197, 94, 0.32);
+  background: rgba(34, 197, 94, 0.05);
+}
+.note-box.note-good h4 { color: #86efac; }
+
+.note-box.note-lost {
+  border-color: rgba(239, 68, 68, 0.34);
+  background: rgba(239, 68, 68, 0.055);
+}
+.note-box.note-lost h4 { color: #fca5a5; }
+
+.note-box.note-improve {
+  border-color: var(--border-gold);
+  background: rgba(212, 175, 55, 0.055);
+}
+.note-box.note-improve h4 { color: var(--gold-bright); }
+
 .gallery-grid {
   display: flex;
   flex-direction: column;
