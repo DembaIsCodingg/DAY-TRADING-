@@ -1375,16 +1375,16 @@ window.GOLD_CLOTH_DATA = {
                        "exit":  "3,646.9",
                        "open10":  "3,655.3",
                        "riskUsd":  280,
-                       "pnlUsd":  547.2,
+                       "pnlUsd":  545.2,
                        "rMultiple":  2.0,
                        "result":  "Win",
                        "compliant":  true,
                        "violation":  null,
-                       "setupSummary":  "GREEN FN — FULL +2.0R CHRISTMAS EVE MASTERCLASS ON 50K FUNDED! 4H swept \u0026 rejected Weekly Open (3,676–3,677.2) with back-to-back bearish closes. 10:00 AM rallied +8.3 pts to 3,663.6 forming its upper wick, then snapped back BELOW 2x OPOC + 10:00 Open (3,655.3) flipping 4H solid RED (SHORTS ONLY \u003c 10:00) with 4 stacked A Short markers. Shorted 8 MGC @ 3,653.9 (buffered SL 3,657.4 = -$280), trailed stop cleanly to 3,652.0 (+$152 locked) once price cracked 3,650, and rode the 11:00 flush straight to 3,646.9 (right on 2x OVAL + CSVAL 3,646.4) for +$560 gross (+$547.20 net, +2.0R) — flipping 50K Funded green on the week ($50,025+)!",
-                       "didGood":  "10/10 graduation-level execution: out-read the 4H Weekly Open rejection and waited patiently through the entire 10:00–10:25 upper-wick formation without clicking early. Entered cleanly under 2x OPOC + 10:00 O with exact \u003c= $350 risk (-$280), did NOT panic-close when 10:55 missed TP by 0.4 pts, trailed SL above 9:30 Open (3,652.0) to lock profit, and collected the full +2.0R (+$547 net) on the 11:00 AM flush!",
+                       "setupSummary":  "GREEN FN — FULL +2.0R CHRISTMAS EVE MASTERCLASS ON 50K FUNDED! 4H swept \u0026 rejected Weekly Open (3,676–3,677.2) with back-to-back bearish closes. 10:00 AM rallied +8.3 pts to 3,663.6 forming its upper wick, then snapped back BELOW 2x OPOC + 10:00 Open (3,655.3) flipping 4H solid RED (SHORTS ONLY \u003c 10:00) with 4 stacked A Short markers. Shorted 8 MGC @ 3,653.9 (buffered SL 3,657.4 = -$280), trailed stop cleanly to 3,652.0 (+$152 locked) once price cracked 3,650, and rode the 11:00 flush straight to 3,646.9 (right on 2x OVAL + CSVAL 3,646.4) for +$560 gross (+$545.20 net, +2.0R) — flipping 50K Funded green on the week ($50,030.15)!",
+                       "didGood":  "10/10 graduation-level execution: out-read the 4H Weekly Open rejection and waited patiently through the entire 10:00–10:25 upper-wick formation without clicking early. Entered cleanly under 2x OPOC + 10:00 O with exact \u003c= $350 risk (-$280), did NOT panic-close when 10:55 missed TP by 0.4 pts, trailed SL above 9:30 Open (3,652.0) to lock profit, and collected the full +2.0R (+$545.20 net) on the 11:00 AM flush!",
                        "whyLost":  null,
                        "improveNext":  "Nothing to fix on this execution — literally save these 3 screenshots as the gold-standard blueprint for every single future 1:2 trade!",
-                       "lesson":  "Holding calmly through a 0.4-pt TP tease with a trailed stop turned +$325 into a full +2.0R (+$547 net) payday — AND pushed 50K Funded back green on the week right alongside passing Funded Account #2!",
+                       "lesson":  "Holding calmly through a 0.4-pt TP tease with a trailed stop turned +$325 into a full +2.0R (+$545.20 net) payday — AND pushed 50K Funded back green on the week right alongside passing Funded Account #2!",
                        "images":  [
                                       {
                                           "src":  "images/2026-12-24-50k-01-4h.png",
@@ -1396,7 +1396,7 @@ window.GOLD_CLOTH_DATA = {
                                       },
                                       {
                                           "src":  "images/2026-12-24-50k-03-tp.png",
-                                          "caption":  "11:01 AM — GREEN FN! 11:00 Flush Smashed 3,646.9 TP Right on 2x OVAL + CSVAL (+$547.20 Net / +2.0R)"
+                                          "caption":  "11:01 AM — GREEN FN! 11:00 Flush Smashed 3,646.9 TP Right on 2x OVAL + CSVAL (+$545.20 Net / +2.0R)"
                                       }
                                   ]
                    }
