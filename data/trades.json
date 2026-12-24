@@ -4,7 +4,7 @@
                  "subtitle":  "AMT × Volume Profile Backtest \u0026 Live Archive",
                  "owner":  "Demba Soumare",
                  "strategyVersion":  "Gold Cloth v2 (4H Framing × AMT/VP)",
-                 "lastUpdated":  "2026-12-23",
+                 "lastUpdated":  "2026-12-24",
                  "defaultRiskUsd":  350,
                  "dailyLockoutUsd":  700
              },
@@ -1317,6 +1317,44 @@
                                       {
                                           "src":  "images/2026-12-23-eval2-03-tp.png",
                                           "caption":  "11:12 AM — Tagged 3,589.4 TP to the Exact Single Tick (+$380.80 Net, Equity $26,118.40)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-12-24-mgc-live-1",
+                       "date":  "2026-12-24",
+                       "dayOfWeek":  "Thu",
+                       "month":  "2026-12",
+                       "mode":  "Live",
+                       "symbol":  "MGC1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Gold (A+)",
+                       "size":  "8 MGC (25K Eval #2 -\u003e FUNDED!)",
+                       "entry":  "3,654.2",
+                       "stop":  "3,657.9",
+                       "exit":  "3,652.1",
+                       "open10":  "3,655.3",
+                       "riskUsd":  250,
+                       "pnlUsd":  155.0,
+                       "rMultiple":  0.6,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "CHRISTMAS EVE PASSING TRADE! Trusted macro Bearish structure below Weekly Open (3,677.2). After 10:00–10:25 trapped late buyers at 3,663.5 (failed breakout above CSPOC), price slammed back BELOW 2x OPOC + 10:00 Open (3,655.3), flipping the 4H candle solid RED (SHORTS ONLY \u003c 10:00) with stacked A Short markers. Shorted 8 MGC @ 3,654.2 and exited cleanly right above 9:30 Open (3,651.6) at 3,652.1 (+$168 gross / ~$155 net) — crossing $26,250 and passing 25K Funded Account #2 (5/5 straight green days)!",
+                       "didGood":  "1) Trusted your own macro Bearish read below Weekly Open (3,677.2) instead of getting faked out by the +1.1% morning pop. 2) Waited patiently until price ACTUALLY broke back below 2x OPOC + 10:00 Open (3,655.3) so 4H flipped RED and HUD locked SHORTS ONLY (\u003c 10:00). 3) Exited right above 9:30 Open (3,651.6) at 3,652.1 — literally seconds before Gold bounced back to 3,655.0 — locking in Funded Account #2 cleanly!",
+                       "whyLost":  null,
+                       "improveNext":  "Only tiny polish for the brand-new 25K Funded: keep sizing at 4–5 MGC so a 3.7–5.0 pt buffered stop stays strictly \u003c= $250 max risk (8 MGC on 3.7 pts = $296). Otherwise 10/10 surgical finish!",
+                       "lesson":  "SECOND FUNDED ACCOUNT UNLOCKED (5/5 green days)! Letting the 10:00 Open (3,655.3) act as the lie detector turned a tricky Christmas Eve morning into a clean pass.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-12-24-01-exec.png",
+                                          "caption":  "10:46 AM — Short 8 MGC @ 3,654.2 -\u003e 3,652.1 (Right Above 9:30 Open 3,651.6, SHORTS ONLY \u003c 10:00)"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-24-02-passed.png",
+                                          "caption":  "LUCIDFLEX 25K: PASSING! — 5/5 Straight Green Days -\u003e Funded Account #2 Unlocked!"
                                       }
                                   ]
                    }
