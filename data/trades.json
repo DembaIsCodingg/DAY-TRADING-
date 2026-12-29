@@ -3,8 +3,8 @@
                  "title":  "GOLD CLOTH",
                  "subtitle":  "AMT × Volume Profile Backtest \u0026 Live Archive",
                  "owner":  "Demba Soumare",
-                 "strategyVersion":  "Gold Cloth v2 (4H Framing × AMT/VP)",
-                 "lastUpdated":  "2026-12-24",
+                 "strategyVersion":  "Gold Cloth v3 (4H + Weekly Open × 3 Cards × 10:00 Rule)",
+                 "lastUpdated":  "2026-12-29",
                  "defaultRiskUsd":  350,
                  "dailyLockoutUsd":  700
              },
@@ -1397,6 +1397,94 @@
                                       {
                                           "src":  "images/2026-12-24-50k-03-tp.png",
                                           "caption":  "11:01 AM — GREEN FN! 11:00 Flush Smashed 3,646.9 TP Right on 2x OVAL + CSVAL (+$545.20 Net / +2.0R)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-12-29-mes-live-2",
+                       "date":  "2026-12-29",
+                       "dayOfWeek":  "Tue",
+                       "month":  "2026-12",
+                       "mode":  "Live",
+                       "symbol":  "MES1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Silver (A)",
+                       "size":  "11 MES (50K Funded)",
+                       "entry":  "7,465.75",
+                       "stop":  "7,472.75",
+                       "exit":  "7,456.25",
+                       "open10":  "7,476.00",
+                       "riskUsd":  350,
+                       "pnlUsd":  329.0,
+                       "rMultiple":  0.9,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "50K Funded Live Day 1 recovery win! Came in Bearish below Weekly Open (7,488.50) after overnight rejected 7,488.50 twice. Second-guessing the Bearish read off a brief 9:58 green bounce into 4x OPOC (7,478.50) caused early stop-outs in the 10:00 chop, before locking back into Bearish conviction at 10:34: shorted 11 MES @ 7,465.75 on the retest under OVAL/PDPOC and rode straight to 7,456.25 (+9.50 pts / +$522.50 gross) — wiping morning drawdown to close +$329.00 net ($50,359.15, Winning Day 3/5)!",
+                       "didGood":  "Stayed calm and emotionally detached through early drawdown (\"it\u0027s only money\"), trusted personal Bearish read below Weekly Open (7,488.50) \u0026 red 10:00 Open (7,476.00) at 10:34, caught a clean +9.50-pt drop to finish +$329.00 net ($50,359.15), and locked out flat with Winning Day 3/5 banked!",
+                       "whyLost":  "Early drawdown came from letting a 2-minute 9:58 green bounce into 4x OPOC resistance plant doubt in an already-clear Bearish bias below Weekly Open (7,488.50), leading to tight early stop-outs instead of trusting Bearish with a buffered stop above the daily high.",
+                       "improveNext":  "Never let a 2-minute pre-10:00 green flicker override a Bearish bias below Weekly Open. Trust your own first read, place one buffered wall-shield stop above the high, and stick to max 2 clean shots.",
+                       "lesson":  "Double-green Payout Cycle #1 opener (+$713 combined across 50K \u0026 25K)! Trust your eyes when price is below Weekly Open and red under 10:00 Open — calm detachment turns rocky starts into Winning Day 3/5.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-12-29-mes-01-4h.png",
+                                          "caption":  "9:10 AM — MES1! 4H Coiling Beneath Weekly Open (7,488.50)"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-29-mes-02-pre.png",
+                                          "caption":  "9:33 AM — Card #1 Sideways Overnight Box Below Weekly Open (7,488.50)"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-29-mes-03-exec.png",
+                                          "caption":  "10:56 AM — 10:34 Recovery Short 11 MES @ 7,465.75 -\u003e 7,456.25 (+$329.00 Net · $50,359.15 · Day 3/5)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-12-29-mgc-live-1",
+                       "date":  "2026-12-29",
+                       "dayOfWeek":  "Tue",
+                       "month":  "2026-12",
+                       "mode":  "Live",
+                       "symbol":  "MGC1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Gold (A+)",
+                       "size":  "8 MGC (25K Funded)",
+                       "entry":  "3,587.0",
+                       "stop":  "3,591.9",
+                       "exit":  "3,582.2",
+                       "open10":  "3,587.6",
+                       "riskUsd":  250,
+                       "pnlUsd":  384.0,
+                       "rMultiple":  1.5,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "Payout Cycle #1 Day 1 opener on brand-new LucidFlex 25K Funded! 4H Bearish downtrend -65 pts below Weekly Open (3,659.5) + Card #2 London Sweep \u0026 Turn rejecting OVAH (3,634.0). Canceled early 9:51 limit, stayed hands off during the 10:00-10:15 green trap wick to 3,591.9, then sniped Short 8 MGC @ 3,587.0 (0.6 pts below 10:00 Open 3,587.6) and front-ran the 3,580 4H low at 3,582.2 (+4.8 pts / +$384 gross) right before the 10:21 waterfall smashed to 3,569.6 — Winning Day 1/5 banked!",
+                       "didGood":  "10/10 patience \u0026 precision: canceled the early pre-10:00 limit, waited calmly through the green CLASH wick to 3,591.9, shorted right beneath 10:00 Open (3,587.0) as price held strongly below it, locked +$384 gross ahead of the 3,580 4H low, and walked away green with zero FOMO.",
+                       "whyLost":  null,
+                       "improveNext":  "Keep live 25K MGC sizing at 3-4 MGC whenever the 10:00 wick needs a 6-8 pt wall-shield stop so single-trade risk always stays strictly \u003c= $250.",
+                       "lesson":  "Smooth, boring Gold Cloth execution opens Payout Cycle #1 with Day 1/5 on the 25K Funded. Letting price hold cleanly below 10:00 Open makes the trigger effortless.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-12-29-mgc-01-4h.png",
+                                          "caption":  "9:38 AM — 4H Bearish Downtrend -65 pts Below Weekly Open (3,659.5)"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-29-mgc-02-pre.png",
+                                          "caption":  "9:39 AM — Overnight Card #2 Sweep \u0026 Turn Rejecting OVAH (3,634.0)"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-29-mgc-03-trap.png",
+                                          "caption":  "10:06 AM — Green 10:00 Trap Wick Building Above 10:00 Open (3,587.6) — Hands Off"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-29-mgc-04-exec.png",
+                                          "caption":  "10:34 AM — Sniper Short 8 MGC @ 3,587.0 -\u003e 3,582.2 (+$384 Gross, 25K Funded Day 1/5)"
                                       }
                                   ]
                    }

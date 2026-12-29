@@ -852,6 +852,13 @@
       $("#playbookModal").classList.remove("hidden");
     });
 
+    const posterCard = $("#playbookPosterCard");
+    if (posterCard) {
+      posterCard.addEventListener("click", () => {
+        openLightbox([{ src: "images/gold-cloth-visual-playbook.png", caption: "✦ Gold Cloth v3.0 — Visual Playbook Poster" }], 0);
+      });
+    }
+
     $("#openLogBtn").addEventListener("click", () => {
       $("#drawerBackdrop").classList.remove("hidden");
       $("#logDrawer").classList.remove("hidden");
