@@ -603,7 +603,29 @@
 
     const pnlCls = t.pnlUsd > 0 ? "val-win" : t.pnlUsd < 0 ? "val-loss" : "";
 
+    const sameDay = state.trades.filter((x) => x.date === t.date);
+    const daySwitcherHtml =
+      sameDay.length > 1
+        ? `
+          <div class="day-switcher">
+            <span class="day-switcher-label">${sameDay.length} sessions on ${escapeHtml(t.date)}:</span>
+            <div class="day-switcher-pills">
+              ${sameDay
+                .map(
+                  (s) => `
+                  <button type="button" class="day-pill ${s.id === t.id ? "active" : ""}" data-switch-id="${escapeHtml(s.id)}">
+                    ${escapeHtml(s.symbol)} · ${fmtUsd(s.pnlUsd)}
+                  </button>
+                `
+                )
+                .join("")}
+            </div>
+          </div>
+        `
+        : "";
+
     $("#drawerBody").innerHTML = `
+      ${daySwitcherHtml}
       ${violationHtml}
       <div class="spec-grid">
         <div class="spec-box"><div class="spec-k">Direction / Size</div><div class="spec-v">${escapeHtml(t.direction)} · ${escapeHtml(t.size)}</div></div>
@@ -633,6 +655,14 @@
 
       ${galleryHtml}
     `;
+
+    // Bind same-day switcher pills
+    $("#drawerBody").querySelectorAll(".day-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = state.trades.find((x) => x.id === btn.dataset.switchId);
+        if (target) openTradeDrawer(target);
+      });
+    });
 
     // Bind lightbox clicks
     $("#drawerBody").querySelectorAll(".gallery-card").forEach((card) => {

@@ -967,6 +967,49 @@ body {
   font-size: 12.5px;
 }
 
+.day-switcher {
+  background: var(--bg-card);
+  border: 1px solid var(--border-gold);
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.day-switcher-label {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+}
+.day-switcher-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.day-pill {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text-soft);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  padding: 6px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+.day-pill:hover {
+  color: var(--text);
+  border-color: var(--border-gold);
+}
+.day-pill.active {
+  background: var(--gold-dim);
+  color: var(--gold-bright);
+  border-color: var(--border-gold-strong);
+  font-weight: 600;
+}
+
 .note-box {
   background: var(--bg-card);
   border: 1px solid var(--border);
