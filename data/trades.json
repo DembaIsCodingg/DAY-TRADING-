@@ -4,7 +4,7 @@
                  "subtitle":  "AMT × Volume Profile Backtest \u0026 Live Archive",
                  "owner":  "Demba Soumare",
                  "strategyVersion":  "Gold Cloth v3 (4H + Weekly Open × 3 Cards × 10:00 Rule)",
-                 "lastUpdated":  "2026-12-29",
+                 "lastUpdated":  "2026-12-30",
                  "defaultRiskUsd":  350,
                  "dailyLockoutUsd":  700
              },
@@ -1459,13 +1459,13 @@
                        "exit":  "3,582.2",
                        "open10":  "3,587.6",
                        "riskUsd":  250,
-                       "pnlUsd":  384.0,
+                       "pnlUsd":  369.2,
                        "rMultiple":  1.5,
                        "result":  "Win",
                        "compliant":  true,
                        "violation":  null,
-                       "setupSummary":  "Payout Cycle #1 Day 1 opener on brand-new LucidFlex 25K Funded! 4H Bearish downtrend -65 pts below Weekly Open (3,659.5) + Card #2 London Sweep \u0026 Turn rejecting OVAH (3,634.0). Canceled early 9:51 limit, stayed hands off during the 10:00-10:15 green trap wick to 3,591.9, then sniped Short 8 MGC @ 3,587.0 (0.6 pts below 10:00 Open 3,587.6) and front-ran the 3,580 4H low at 3,582.2 (+4.8 pts / +$384 gross) right before the 10:21 waterfall smashed to 3,569.6 — Winning Day 1/5 banked!",
-                       "didGood":  "10/10 patience \u0026 precision: canceled the early pre-10:00 limit, waited calmly through the green CLASH wick to 3,591.9, shorted right beneath 10:00 Open (3,587.0) as price held strongly below it, locked +$384 gross ahead of the 3,580 4H low, and walked away green with zero FOMO.",
+                       "setupSummary":  "Payout Cycle #1 Day 1 opener on brand-new LucidFlex 25K Funded! 4H Bearish downtrend -65 pts below Weekly Open (3,659.5) + Card #2 London Sweep \u0026 Turn rejecting OVAH (3,634.0). Canceled early 9:51 limit, stayed hands off during the 10:00-10:15 green trap wick to 3,591.9, then sniped Short 8 MGC @ 3,587.0 (0.6 pts below 10:00 Open 3,587.6) and front-ran the 3,580 4H low at 3,582.2 (+4.8 pts / +$384 gross / +$369.20 net) right before the 10:21 waterfall smashed to 3,569.6 — Winning Day 1/5 banked!",
+                       "didGood":  "10/10 patience \u0026 precision: canceled the early pre-10:00 limit, waited calmly through the green CLASH wick to 3,591.9, shorted right beneath 10:00 Open (3,587.0) as price held strongly below it, locked +$369.20 net ahead of the 3,580 4H low, and walked away green with zero FOMO.",
                        "whyLost":  null,
                        "improveNext":  "Keep live 25K MGC sizing at 3-4 MGC whenever the 10:00 wick needs a 6-8 pt wall-shield stop so single-trade risk always stays strictly \u003c= $250.",
                        "lesson":  "Smooth, boring Gold Cloth execution opens Payout Cycle #1 with Day 1/5 on the 25K Funded. Letting price hold cleanly below 10:00 Open makes the trigger effortless.",
@@ -1484,7 +1484,99 @@
                                       },
                                       {
                                           "src":  "images/2026-12-29-mgc-04-exec.png",
-                                          "caption":  "10:34 AM — Sniper Short 8 MGC @ 3,587.0 -\u003e 3,582.2 (+$384 Gross, 25K Funded Day 1/5)"
+                                          "caption":  "10:34 AM — Sniper Short 8 MGC @ 3,587.0 -\u003e 3,582.2 (+$369.20 Net, 25K Funded Day 1/5)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-12-30-mes-live-1",
+                       "date":  "2026-12-30",
+                       "dayOfWeek":  "Wed",
+                       "month":  "2026-12",
+                       "mode":  "Live",
+                       "symbol":  "MES1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Gold (A+)",
+                       "size":  "10 MES (50K Funded)",
+                       "entry":  "7,451.50",
+                       "stop":  "7,458.50",
+                       "exit":  "7,444.00",
+                       "open10":  "7,452.75",
+                       "riskUsd":  350,
+                       "pnlUsd":  365.0,
+                       "rMultiple":  1.0,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "WALL-SHIELD MASTERCLASS ON 50K FUNDED (WINNING DAY 4/5)! 4H Bearish -31.75 pts below Weekly Open (7,488.50) + Card #1 Sideways London box rejecting 4x OPOC (7,457.50). Shorted 10 MES @ 7,451.50 beneath 10:00 Open (7,452.75) with exact -$350 Wall-Shield SL at 7,458.50 (+1.0 pt behind OPOC 7,457.50). Survived the 10:22 stop-run to 7,457.50 by 1.0 full point with ice-cold hands off the mouse, then rode the 10:25-10:29 meltdown straight to 7,444.00 TP (+0.50 pt inside PDVAL 7,443.50) for +$375 gross / +$365.00 net — pushing 50K Funded to $50,724.15 (4/5 winning days, 1 away from Payout #1)!",
+                       "didGood":  "10/10 execution \u0026 composure: placed the hard Wall-Shield SL behind OPOC (7,458.50 = exact -$350), did NOT panic-close during the 10:22 spike to 7,457.50, front-ran PDVAL (7,443.50) cleanly at 7,444.00, and locked out the 50K immediately with zero FOMO even as MES kept melting to 7,438!",
+                       "whyLost":  null,
+                       "improveNext":  "Only minor polish: waiting until after the 10:22 green wick flip gives an even cleaner zero-heat entry (7,452.25), though your 7,458.50 Wall-Shield SL proved why stop-behind-wall protection is unbeatable!",
+                       "lesson":  "A real Wall-Shield SL behind OPOC (7,458.50) turns a scary 10:22 stop-run into an effortless +$365.00 net payday ($50,724.15 · Day 4/5)!",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-12-30-mes-01-4h.png",
+                                          "caption":  "9:49 AM — MES1! 4H Bearish -31.75 pts Below Weekly Open (7,488.50)"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-30-mes-02-pre.png",
+                                          "caption":  "9:50 AM — Card #1 Sideways London Box Beneath 4x OPOC Wall (7,457.50)"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-30-mes-03-trap.png",
+                                          "caption":  "10:23 AM — 10:22 Spike Tagged OPOC (7,457.50), Missed Wall-Shield SL (7,458.50) by 1.0 pt!"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-30-mes-04-tp.png",
+                                          "caption":  "10:29 AM — Full TP Smashed @ 7,444.00 (+$365.00 Net · $50,724.15 · 50K Day 4/5)"
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "2026-12-30-mgc-live-2",
+                       "date":  "2026-12-30",
+                       "dayOfWeek":  "Wed",
+                       "month":  "2026-12",
+                       "mode":  "Live",
+                       "symbol":  "MGC1!",
+                       "bias":  "Bearish",
+                       "direction":  "Short",
+                       "condition":  "Trap Set",
+                       "rank":  "Gold (A+)",
+                       "size":  "4 MGC (25K Funded)",
+                       "entry":  "3,559.3",
+                       "stop":  "3,564.4",
+                       "exit":  "3,551.4",
+                       "open10":  "3,567.9",
+                       "riskUsd":  204,
+                       "pnlUsd":  309.6,
+                       "rMultiple":  1.5,
+                       "result":  "Win",
+                       "compliant":  true,
+                       "violation":  null,
+                       "setupSummary":  "100/100 TEXTBOOK GOLD CLOTH ON 25K FUNDED — 4-FOR-4 PAYOUT CYCLE #1 SWEEP! 4H Bearish -100 pts below Weekly Open (3,659.5) + Card #2 London Sweep \u0026 Turn rejecting PDVAH (3,580.0). 10:00 AM spiked green above 10:00 Open (3,567.9) \u0026 OVAH (3,569.5), then slammed solid RED back beneath 10:00 Open. Executed upgraded Stop-First sizing: Short 4 MGC @ 3,559.3 with hard Wall-Shield SL at 3,564.4 (-$204 behind HVN/lower high) and hard OCO TP at 3,551.4 (+0.1 pt ahead of PDVAL 3,551.3). Refused to move TP lower out of greed and collected full +$316 gross / +$309.60 net (+1.5R) — pushing 25K Funded to $25,678.80 (Winning Day 2/5)!",
+                       "didGood":  "100/100 flawless execution: fixed yesterday\u0027s sizing overnight (4 MGC = -$204 max risk strictly inside -$250 cap), hid SL cleanly behind the HVN/lower high (3,564.4) surviving the 10:23 bounce, obeyed the TP rule by refusing to drag TP past PDVAL (3,551.3), and walked away double-green (+$674.60 net combined before 10:37 AM ahead of FOMC Minutes)!",
+                       "whyLost":  null,
+                       "improveNext":  "Nothing to change — literally photocopy this 4 MGC bracket execution for the remaining 3 winning days on the 25K Funded!",
+                       "lesson":  "4-for-4 (100% live WR, +$1,372.80 net in two mornings!) — proper Stop-First sizing + Wall-Shield SL + zero greed at PDVAL makes funding feel automatic.",
+                       "images":  [
+                                      {
+                                          "src":  "images/2026-12-30-mgc-01-4h.png",
+                                          "caption":  "9:47 AM — MGC1! 4H Downtrend -100 pts Below Weekly Open (3,659.5)"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-30-mgc-02-pre.png",
+                                          "caption":  "9:48 AM — Card #2 Sweep \u0026 Turn Rejecting PDVAH (3,580.0) -\u003e Retesting OPOC (3,559.5)"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-30-mgc-03-open.png",
+                                          "caption":  "10:25 AM — Textbook 4 MGC Short @ 3,559.3 (SL 3,564.4 -$204 -\u003e TP 3,551.4 +$316)"
+                                      },
+                                      {
+                                          "src":  "images/2026-12-30-mgc-04-tp.png",
+                                          "caption":  "10:36 AM — Full TP Smashed @ 3,551.4 (+$309.60 Net · $25,678.80 · 25K Day 2/5)"
                                       }
                                   ]
                    }
